@@ -1,7 +1,8 @@
+const { withBla } = require('../tools/bla/bundler.cjs');
 /**
  * @type {import('next').NextConfig}
  */
-module.exports = {
+module.exports = withBla({
 	images: {
 		domains: [
 			"images.unsplash.com",
@@ -15,4 +16,4 @@ module.exports = {
 			},
 		],
 	},
-};
+});

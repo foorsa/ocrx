@@ -1,0 +1,9 @@
+{
+  "project": "foorsa/ocrx",
+  "appDirectory": "client",
+  "packageManager": "npm",
+  "targets": [
+    "client/.next/static"
+  ],
+  "mode": "next"
+}
